@@ -23,3 +23,12 @@ body {
   background: #000000;
   color: #ffffff;
 }
+
+
+::-webkit-scrollbar {
+  display: none;
+}
+
+html {
+  scrollbar-width: none;
+}

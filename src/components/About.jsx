@@ -1,3 +1,4 @@
+
 import React from "react";
 import { GoArrowUpRight } from "react-icons/go";
 
@@ -17,81 +18,105 @@ const About = () => {
 
       {/* Main Content Grid */}
       <div className="w-full flex flex-col lg:flex-row items-start justify-between gap-12 lg:gap-16">
-        {/* Left Column: Bold Editorial Statement + Bio */}
+
+        {/* Left Column */}
         <div className="w-full lg:w-[60%] flex flex-col gap-8">
+
           <h2 className="font-['Montserrat',sans-serif] font-bold text-3xl sm:text-4xl lg:text-5xl leading-tight tracking-tight">
-            Designing bold brand identities & crafting clean, interactive web experiences.
+            Building digital experiences through code, creativity & thoughtful design.
           </h2>
 
-          {/* Indented Editorial Paragraph matching your Hero style */}
+          {/* Introduction */}
           <p className="indent-12 md:indent-16 text-base sm:text-lg text-gray-700 leading-relaxed text-justify">
-            I’m Soumyaranjan, a multidisciplinary designer and frontend developer focused on bridging visual brand storytelling with modern web engineering. From geometric logo systems and typography to responsive React interfaces, I build digital products that feel intentional, minimal, and memorable.
+            I’m Soumyaranjan, a Computer Science Engineering student
+            with an interest in web development and design. I enjoy
+            exploring technology, experimenting with creative ideas,
+            and turning concepts into functional digital experiences.
+            With a foundation in HTML, CSS, JavaScript, React, and Java,
+            I’m continuously learning and developing my skills through
+            hands-on projects.
           </p>
 
           {/* Action Buttons */}
           <div className="pt-2 flex flex-wrap items-center gap-4">
+
             <a
               href="#projects"
-              className="group py-3.5 px-7 bg-black text-white rounded-full flex items-center gap-2 text-sm sm:text-base font-medium hover:bg-gray-800 transition-colors"
+              className="group py-3.5 px-7 bg-black text-white  flex items-center gap-2 text-sm sm:text-base font-medium hover:bg-gray-800 transition-colors"
             >
               <span>Explore Projects</span>
               <GoArrowUpRight className="text-xl transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
             </a>
 
-            <a
-              href="/resume.pdf"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="py-3.5 px-7 border border-black text-black rounded-full text-sm sm:text-base font-medium hover:bg-black hover:text-white transition-colors"
-            >
-              Download CV
-            </a>
           </div>
         </div>
 
-        {/* Right Column: Key Highlights / Stats & Focus Areas */}
+        {/* Right Column */}
         <div className="w-full lg:w-[35%] flex flex-col gap-6 border-t lg:border-t-0 lg:border-l border-gray-200 pt-8 lg:pt-2 lg:pl-12">
-          {/* Stat Cards */}
+
+          {/* Education & Focus */}
           <div className="grid grid-cols-2 gap-6 pb-6 border-b border-gray-200">
+
             <div>
-              <h3 className="font-['Montserrat',sans-serif] font-bold text-3xl sm:text-4xl text-black">
-                02+
+              <h3 className="font-['Montserrat',sans-serif] font-bold text-2xl sm:text-3xl text-black">
+                B.Tech
               </h3>
               <p className="text-xs sm:text-sm text-gray-500 mt-1">
-                Years of Creative & Dev Experience
+                Computer Science & Engineering
               </p>
             </div>
 
             <div>
-              <h3 className="font-['Montserrat',sans-serif] font-bold text-3xl sm:text-4xl text-black">
-                20+
+              <h3 className="font-['Montserrat',sans-serif] font-bold text-2xl sm:text-3xl text-black">
+                Dev + Design
               </h3>
               <p className="text-xs sm:text-sm text-gray-500 mt-1">
-                Brand & Web Projects Delivered
+                My Creative Focus
               </p>
             </div>
+
           </div>
 
           {/* Core Disciplines */}
           <div className="flex flex-col gap-3">
+
             <p className="text-xs uppercase tracking-[0.2em] text-gray-400 font-semibold">
               What I Do
             </p>
+
             <ul className="flex flex-col gap-2.5 text-sm sm:text-base font-medium text-black">
+
               <li className="flex items-center justify-between py-2 border-b border-gray-100">
-                <span>Brand Identity & Monogram Design</span>
+                <span>Frontend Development</span>
                 <span className="text-gray-400 text-xs">01</span>
               </li>
+
               <li className="flex items-center justify-between py-2 border-b border-gray-100">
-                <span>UI/UX & Interactive Web Design</span>
+                <span>UI Design & Web Experiences</span>
                 <span className="text-gray-400 text-xs">02</span>
               </li>
+
               <li className="flex items-center justify-between py-2 border-b border-gray-100">
-                <span>Frontend Development (React & Tailwind)</span>
+                <span>Java Programming</span>
                 <span className="text-gray-400 text-xs">03</span>
               </li>
+
             </ul>
           </div>
+
+          {/* Current Focus */}
+          <div className="pt-3">
+            <p className="text-xs uppercase tracking-[0.2em] text-gray-400 font-semibold mb-3">
+              Currently Focused On
+            </p>
+
+            <p className="text-sm sm:text-base text-gray-600 leading-relaxed">
+              Learning, building practical projects, improving my
+              problem-solving skills, and growing as a developer
+              and designer.
+            </p>
+          </div>
+
         </div>
       </div>
     </section>
